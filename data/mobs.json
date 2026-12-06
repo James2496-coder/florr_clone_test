@@ -3,7 +3,7 @@
         "name": "Bee",
         "damage": 50,
         "health": 35,
-        "size": 0.8333,
+        "size": 55,
         "visual_scale": 0.8,
         "speed": 0.1,
         "chase_speed": 0.975,
